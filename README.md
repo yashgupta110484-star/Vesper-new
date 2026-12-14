@@ -1,14 +1,7 @@
-# Vesper AI Studio — Preview
+# Vesper YouTube Analyst Upgrade
 
-This is a static, browser-ready front-end preview.
+Replace the current repository's `index.html` with this file.
 
-## Run locally
-Open `index.html` in a browser.
+New: CSV import with `title,views,likes,comments` columns; local calculations for total views, likes plus comments, per-video engagement rate, a performance table and simple review suggestions. CSV processing stays in the browser.
 
-## Deploy
-Upload the contents of this folder to a static hosting provider such as Netlify Drop, or commit the files to GitHub and import the repository into Vercel.
-
-## Important limitations
-This preview does not include real authentication, a cloud database, Gemini API calls, YouTube OAuth/Data API, admin permissions, encrypted vault storage, or production security. The agent and YouTube sections use local demo templates only. Do not store passwords, API keys, or sensitive data in the browser vault.
-
-For a production build, add a server-side API layer, Supabase Auth + database with Row Level Security, Google OAuth/YouTube Data API, secret environment variables, and security testing.
+This remains a static preview. It does not include real AI, YouTube API/OAuth, login, cloud database or admin permissions. Do not treat the simple engagement rate as an official universal YouTube metric.
